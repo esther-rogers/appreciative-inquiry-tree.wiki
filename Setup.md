@@ -100,4 +100,4 @@ Reload the page (top right).
 
 ![Imgur](https://i.imgur.com/gTUt7LU.png)
 
-
+Not working? Check out [[Troubleshooting]].
