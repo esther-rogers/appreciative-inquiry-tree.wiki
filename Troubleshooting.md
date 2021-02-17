@@ -19,4 +19,4 @@ This is likely because the module is not installed. Open a Bash console and ente
 
 * *The app is pulling data from the wrong Excel file.* <br> The app expects only one excel file in each folder, and will read from the first one it finds. Ensure all excel files you wish the app to read are in their own unique folders, and any excel files you do not wish it to read are stored somewhere other than Dropbox/Apps/Appreciative Inquiry.
 
-* *The wrong text is appearing on the tree.* <br> This is likely because your Themes are not where the app expects them within your Excel workbook. Check your data entry structure matches the provided template.
+* *The wrong text is appearing on the tree / text is missing from the tree.* <br> This is likely because your Themes are not where the app expects them within your Excel workbook. Check your data entry structure matches the provided template.
