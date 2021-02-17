@@ -1,0 +1,22 @@
+## PythonAnywhere is giving an error.
+
+The best place to start is your error log.
+
+![Imgur](https://i.imgur.com/FoS4Fda.png)
+
+
+Some common errors:
+
+* ```ImportError: cannot import name 'app' from 'flask_app'```. 
+This is likely because the WSGI is not configured correctly. In the **Web** tab, open the WSGI file ```...pythonanywhere_com_wsgi.py``` by clicking on its address. Check ```project_home``` contains the correct address of your ```.py``` file. In most cases this is ```/home/yourusername/appreciative-inquiry-tree-main```. If not, locate the ```.py``` file in the **Files** tab and note its address.
+
+* ```ImportError: No module named [module]```. 
+This is likely because the module is not installed. Open a Bash console and enter ```pip3.8 install --user [modulename]"```, replacing ```[modulename]``` with the name of the module from the error message. Note that it is literally ```--user```; do not replace this with your username.
+
+## Something else is wrong.
+
+* *The homepage at yourusername.pythonanywhere.com is blank.* <br> This is likely because the app is not finding any folders in your dropbox containing Excel files. The app expects each Appreciative Inquiry session to be in its own folder, and for that folder to contain only one excel file. It expects them to be located in Dropbox/Apps/Appreciative Inquiry (or whatever you named your app when registering it with Dropbox). The Appreciative Inquiry folder icon should contain a small puzzle piece, indicating that it is linked with your app. Check the file structure of your Dropbox, and whether your app is [linked with your Dropbox](https://www.dropbox.com/developers) correctly.
+
+* *The app is pulling data from the wrong Excel file.* <br> The app expects only one excel file in each folder, and will read from the first one it finds. Ensure all excel files you wish the app to read are in their own unique folders, and any excel files you do not wish it to read are stored somewhere other than Dropbox/Apps/Appreciative Inquiry.
+
+* *The wrong text is appearing on the tree.* <br> This is likely because your Themes are not where the app expects them within your Excel workbook. Check your data entry structure matches the provided template.
