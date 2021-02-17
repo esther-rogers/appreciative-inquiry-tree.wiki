@@ -92,12 +92,11 @@ OAuth is not currently supported; you will need to generate an access token.
 
 Be careful to keep this token safe; if posting code publicly or passing it on to others, be sure to remove this token first.
 
-In the **Files** tab of PythonAnywhere, open up ```flask_app.py```. Set ```token = "[your token]"```
-
-![Imgur](https://i.imgur.com/4HqRR7T.png)
+In the **Files** tab of PythonAnywhere, open up ```flask_app.py```. Set ```token = "your token"```. Don't forget the quotation marks!
+![Imgur](https://i.imgur.com/y7GPZLN.png)
 
 Reload the page (top right).
 
 ![Imgur](https://i.imgur.com/gTUt7LU.png)
 
-Not working? Check out [[Troubleshooting]].
+That should be everything! Not working? Check out [[Troubleshooting]].
