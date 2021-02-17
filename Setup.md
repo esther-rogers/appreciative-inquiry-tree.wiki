@@ -39,7 +39,7 @@ Upload the [.zip file](https://github.com/esther-rogers/appreciative-inquiry-tre
 
 You should see it in your root directory. 
 
-![Imgur](https://i.imgur.com/qXHOBVy.png)
+![Imgur](https://i.imgur.com/YAUdIUl.png)
 
 Click the **Consoles** link towards the top right.
 
