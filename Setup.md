@@ -1,5 +1,3 @@
-# Setup
-
 This webapp is intended for deployment to a [platform-as-a-service (PaaS)](https://www.fullstackpython.com/platform-as-a-service.html). For this setup tutorial we'll use [PythonAnywhere](https://www.pythonanywhere.com/).
 
 ### Download the zip file
