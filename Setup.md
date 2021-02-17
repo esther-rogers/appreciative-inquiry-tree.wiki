@@ -49,9 +49,9 @@ Start a new Bash console, if you don't have one active already.
 
 Enter ```unzip appreciative-inquiry-tree-main.zip```
 
-![Imgur](https://i.imgur.com/KnJCTae.png)
+![Imgur](https://i.imgur.com/QvcglDT.png)
 
-(Be sure the filename matches your zip file; if it is called something other than ```appreciative-inquiry-main```, alter the above command accordingly. If you're seeing ```unzip:  cannot find or open appreciative-inquiry-tree-main.zip```, this is most likely your problem.)
+(Be sure the filename matches your zip file; if it is called something other than ```appreciative-inquiry-tree-main```, alter the above command accordingly. If you're seeing ```unzip:  cannot find or open appreciative-inquiry-tree-main.zip```, this is most likely your problem.)
 
 Close the console and return to the **Files** tab. You should see a new directory containing the necessary files.
 
