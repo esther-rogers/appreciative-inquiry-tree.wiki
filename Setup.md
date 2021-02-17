@@ -104,7 +104,7 @@ That should be everything! Not working? Check out [[Troubleshooting]].
 ## Optional additional steps:
 
 ### Change the explanatory text.
-There is a short blurb at the top of the page explaining how the metaphor of the tree reflects the values of Appreciative Inquiry. This may be customised. You will need to upload a ```.txt``` file named ```blurb.txt``` to the Appreciative Inquiry folder in your Dropbox (the same place as each session's folder); the app will render this text instead of the default.
+There is a short blurb at the top of the page explaining how the metaphor of the tree reflects the values of Appreciative Inquiry. This may be customised. You will need to upload a ```.txt``` file named ```blurb.txt``` to the Appreciative Inquiry folder in your Dropbox (the same place as each session's folder); the app will render this text instead of the default. Alternatively, you can alter ```get_fallback_blurb()``` within ```flask_app.py```; this is the text rendered when ```blurb.txt``` cannot be found in Dropbox.
 
 ### Adding images.
 Images can also be displayed underneath the tree. A suggested use of this feature is including photos of Dreams projects.
