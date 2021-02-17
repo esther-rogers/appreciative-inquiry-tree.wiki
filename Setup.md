@@ -106,5 +106,10 @@ That should be everything! Not working? Check out [[Troubleshooting]].
 ### Change the explanatory text.
 There is a short blurb at the top of the page explaining how the metaphor of the tree reflects the values of Appreciative Inquiry. This may be customised. You will need to upload a ```.txt``` file named ```blurb.txt``` to the Appreciative Inquiry folder in your Dropbox (the same place as each session's folder); the app will render this text instead of the default.
 
+### Adding images.
+Images can also be displayed underneath the tree. A suggested use of this feature is including photos of Dreams projects.
+
+To do this, place the images in the folder corresponding to the session report you wish them to be displayed in. Due to image hosting limitations imposed by Dropbox, only shared images with *anyone with this link can view* permission can be displayed, as the app depends on these links to display images.
+
 ### Source code control.
 If you're editing code within the PythonAnywhere environment, you can enter git commands into the Bash console. See [this guide](https://blog.pythonanywhere.com/121/#keeping-our-code-under-control).
