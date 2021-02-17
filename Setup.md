@@ -51,7 +51,7 @@ Enter ```unzip appreciative-inquiry-tree-main.zip```
 
 ![Imgur](https://i.imgur.com/QvcglDT.png)
 
-(Be sure the filename matches your zip file; if it is called something other than ```appreciative-inquiry-tree-main```, alter the above command accordingly. If you're seeing ```unzip:  cannot find or open appreciative-inquiry-tree-main.zip```, this is most likely your problem.)
+(Be sure the filename matches your zip file; if it is called something other than ```appreciative-inquiry-tree-main```, alter the above command accordingly. If you're seeing ```unzip:  cannot find or open appreciative-inquiry-tree-main.zip```, mismatching names are most likely the cause.)
 
 Close the console and return to the **Files** tab. You should see a new directory containing the necessary files.
 
@@ -65,14 +65,14 @@ Click on the ```/home...``` link next to source code, and change the directory t
 
 ![Imgur](https://i.imgur.com/iFqckUi.png)
 
-Open the WGSI configuration file and likewise change the project name.
+Open the WGSI configuration file and likewise change the project location.
 
 ![Imgur](https://i.imgur.com/HqAgtjN.png)
 
 
 ### Install required packages.
 
-PythonAnywhere has many common modules [already installed](https://www.pythonanywhere.com/batteries_included/), however the ```dropbox``` module is not one of them.
+PythonAnywhere has many common modules [already installed](https://www.pythonanywhere.com/batteries_included/), however the [Dropbox Python SDK](https://pypi.org/project/dropbox/) is not one of them.
 
 Open the Bash console, and enter ```pip3.8 install --user dropbox``` Note that the command is literally ```--user```; do not replace this with your username.
 
@@ -100,3 +100,11 @@ Reload the page (top right).
 ![Imgur](https://i.imgur.com/gTUt7LU.png)
 
 That should be everything! Not working? Check out [[Troubleshooting]].
+
+## Optional additional steps:
+
+### Change the explanatory text.
+There is a short blurb at the top of the page explaining how the metaphor of the tree reflects the values of Appreciative Inquiry. This may be customised. You will need to upload a ```.txt``` file named ```blurb.txt``` to the Appreciative Inquiry folder in your Dropbox (the same place as each session's folder); the app will render this text instead of the default.
+
+### Source code control.
+If you're editing code within the PythonAnywhere environment, you can enter git commands into the Bash console. See [this guide](https://blog.pythonanywhere.com/121/#keeping-our-code-under-control).
