@@ -26,6 +26,5 @@ Dropbox doesn't support image hosting such that they can be linked to directly a
 
 * **I've made changes, but they're not showing up.** <br> PythonAnywhere requires you to reload within its development environment before changes show up. You can do this in two ways:
 	* In the file editor: Click the blue refresh button in the top left.
-	* In the **Web** tab: Click the green Reload button at the top of the page.
-
+	* In the **Web** tab: Click the green Reload button at the top of the page.<br>
 Alternatively, your browser may need a [hard refresh](https://en.wikipedia.org/wiki/Wikipedia:Bypass_your_cache#Bypassing_cache), forcing it to clear the cache and retrieve the page again. 
